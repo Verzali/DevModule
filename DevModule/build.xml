@@ -1,0 +1,11 @@
+<project name="SF Deploy" default="deployCode" basedir="." xmlns:sf="antlib:com.salesforce">
+    <property file="build.properties"/>
+
+    <target name="deployCode">
+        <sf:deploy username="${sf.username}"
+                   password="${sf.password}"
+                   serverurl="${sf.serverurl}"
+                   deployRoot="src"
+                   runAllTests="false"/>
+    </target>
+</project>
