@@ -8,4 +8,13 @@
                    deployRoot="src"
                    runAllTests="false"/>
     </target>
+
+    <target name="retrieveCode">
+        <mkdir dir="retrieved"/>
+        <sf:retrieve username="${sf.username}"
+                     password="${sf.password}"
+                     serverurl="${sf.serverurl}"
+                     retrieveTarget="retrieved"
+                     unpackaged="manifest/package.xml"/>
+    </target>
 </project>

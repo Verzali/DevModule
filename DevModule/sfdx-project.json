@@ -1,0 +1,21 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "package": "DevModulePackage",
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "default": true
+    }
+  ],
+  "name": "DevModule",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "59.0",
+  "packageAliases": {
+    "DevModulePackage": "0Hod20000007Su1CAE",
+    "DevModulePackage@0.1.0-1": "04td2000000ZxGXAA0",
+    "DevModulePackage@0.1.0-2": "04td2000000ZxI9AAK",
+    "DevModulePackage@0.1.0-3": "04td2000000ZxJlAAK"
+  }
+}
